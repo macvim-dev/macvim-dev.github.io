@@ -1,38 +1,43 @@
     <item>
-      <title>MacVim release-183</title>
+      <title>MacVim release-184</title>
       <description><![CDATA[
 {% include_relative _appcast_style.css %}
 <div>
-{% include releases/r183.html %}
+{% include releases/r184.html %}
 </div>
-<div data-sparkle-version=182>
+<div data-sparkle-version=183>
 <details class=oldVersionToggle>
-<summary>r182</summary>
-{% include releases/r182.html %}
+<summary>r183</summary>
+{% include releases/r183.html %}
 </details>
 </div>
 
 <p><br /><small><a href="https://github.com/macvim-dev/macvim/releases/latest">Latest release notes &gt;</a></small></p>
       ]]></description>
       <sparkle:fullReleaseNotesLink>https://github.com/macvim-dev/macvim/releases</sparkle:fullReleaseNotesLink>
-      <pubDate>Wed, 08 Apr 2026 06:00:00 +0000</pubDate>
+      <pubDate>Sun, 01 Nov 2026 10:00:00 +0000</pubDate>
       <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-      <sparkle:version>183</sparkle:version>
-      <sparkle:shortVersionString>9.2.321</sparkle:shortVersionString>
+      <sparkle:version>184</sparkle:version>
+      <sparkle:shortVersionString>9.2.1252</sparkle:shortVersionString>
       <enclosure type="application/octet-stream"
-        url="https://github.com/macvim-dev/macvim/releases/download/release-183/MacVim.dmg"
-        sparkle:edSignature="77SDKRs5K9Kd7aQBdVymzWOv3C/0MCndmUbJ/Xc18lKN9UVbeCL//QjeXNRqsftQET7E2EuErkl0xBC7AisCBw==" length="25939870"
+        url="https://github.com/macvim-dev/macvim/releases/download/release-184/MacVim.dmg"
+        sparkle:edSignature="3MupLqU1p5t5SPm7S/mGx7SFnl19a/0qvtVnGCCpa2z7Lzv84Dn/M3WBkq/9iLECGiL4v7frVrhi+ll1iOlgBg==" length="26360181"
         />
       <sparkle:deltas>
         <enclosure type="application/octet-stream"
-          url="https://github.com/macvim-dev/macvim/releases/download/release-183/182_to_183.delta"
-          sparkle:deltaFrom="182"
-          sparkle:edSignature="N3fB8mWxmv1GGvV+GC0A9tO70PbPfnnbylDn0cPNzVm0FDwgByF0roTcnfRZqTxRk/IweQ5Ki0iERMsrSecXCQ==" length="3765350"
+          url="https://github.com/macvim-dev/macvim/releases/download/release-184/183_to_184.delta"
+          sparkle:deltaFrom="183"
+          sparkle:edSignature="BS1TEUx2p9byaflNV/4pFa4lHR/iPtGPvUIghBdtncsLkI3iBvtCxKTJs50IfYJlITCy2iY3PxOfvx8Gb2VSCA==" length="2835446"
           />
         <enclosure type="application/octet-stream"
-          url="https://github.com/macvim-dev/macvim/releases/download/release-183/182.1_to_183.delta"
-          sparkle:deltaFrom="182.1"
-          sparkle:edSignature="FoPC03A/ms1U3Y8C4zIvSlePLjWDc98QighwZjpUQEC8TcHpxbUQatTWJSuyH/to/9u7S4zLfg+XP7zfd+9sDA==" length="2818262"
+          url="https://github.com/macvim-dev/macvim/releases/download/release-184/183.1_to_184.delta"
+          sparkle:deltaFrom="183.1"
+          sparkle:edSignature="+cR6dniYxtrVktdzxGPOF7EAWkGgZqIfYpJJQSd1VW0kGlsoeLF4WEciVsQ8Onq+o9AaUqqspVHbMR+7Xu1dAg==" length="2408790"
+          />
+        <enclosure type="application/octet-stream"
+          url="https://github.com/macvim-dev/macvim/releases/download/release-184/183.2_to_184.delta"
+          sparkle:deltaFrom="183.2"
+          sparkle:edSignature="7KGE4J2L6ITYwf6yAuN7rVOgwARt1D7PMAnbLQCJpIjl8BOc9GPlo5De6KCOD4Nv3rWEoTVjUiq0ni6o0IAlDQ==" length="1582874"
           />
       </sparkle:deltas>
 

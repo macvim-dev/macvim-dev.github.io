@@ -1,0 +1,69 @@
+<p>Updated to Vim 9.2.1252</p>
+
+<nav>
+<ul class="toc" id="markdown-toc">
+  <li><a href="#r184-announcements" id="markdown-toc-r184-announcements">Announcements</a>    <ul>
+      <li><a href="#r184-moving-macos-1013---110-support-to-legacy-release" id="markdown-toc-r184-moving-macos-1013---110-support-to-legacy-release">Moving macOS 10.13 - 11.0 support to legacy release</a></li>
+    </ul>
+  </li>
+  <li><a href="#r184-general" id="markdown-toc-r184-general">General</a></li>
+  <li><a href="#r184-new-vim-features" id="markdown-toc-r184-new-vim-features">New Vim Features</a></li>
+  <li><a href="#r184-compatibility" id="markdown-toc-r184-compatibility">Compatibility</a></li>
+</ul>
+
+</nav>
+
+<p>This release mostly brings the Vim version up to date.</p>
+
+<h1 id="r184-announcements">Announcements</h1>
+
+<h2 id="r184-moving-macos-1013---110-support-to-legacy-release">Moving macOS 10.13 - 11.0 support to legacy release</h2>
+
+<p>The next binary release of MacVim will require macOS 12.0 Monterey or above for the normal version. Users of macOS 10.13 - 11.0 will need to use the legacy version instead. If you are updating MacVim via the builtin updater, this should work automatically. For the most part this should be a transparent change for those users, except for an older updater (Sparkle 1).</p>
+
+<p>Note that the last MacVim release made a similar announcement but we never ended up bumping the min requirement.</p>
+
+<h1 id="r184-general">General</h1>
+
+<ul>
+  <li>Sparkle (updater for MacVim) is now updated to 2.9.6. <a href="https://github.com/macvim-dev/macvim/issues/1702">#1702</a></li>
+</ul>
+
+<h1 id="r184-new-vim-features">New Vim Features</h1>
+
+<ul>
+  <li>Modeline now defaults to a limited subset of whitelisted options (<a href="https://macvim.org/docs/redirect.html?tag='modelinestrict'"><code>:h 'modelinestrict'</code></a>). <a href="https://github.com/vim/vim/commit/4c287947164fe26a6bd32e1c9362668388ae7457">v9.2.0350</a>
+    <ul>
+      <li>Note: This change is slightly backwards incompatible. If you want to open files with modelines using non-whistlisted options, you will need to turn it off by adding <code>:set nomodelinestrict</code> to your vimrc.</li>
+    </ul>
+  </li>
+  <li>Popup images (<a href="https://macvim.org/docs/redirect.html?tag=popup-image"><code>:h popup-image</code></a>). This works in terminals that support displaying images. MacVim will support this in a later version. <a href="https://github.com/vim/vim/commit/9d9bad24ad3721f55c5369131b68eb6896f17af1">v9.2.0612</a></li>
+  <li>new bundled color scheme:
+    <ul>
+      <li>novum, port of Neovim’s dev_theme (<a href="https://github.com/vim/vim/issues/20723">vim/vim#20723</a>)</li>
+    </ul>
+  </li>
+  <li>Clickable regions in the statusline, tabline and tabpanel with the new %[FuncName] item.</li>
+  <li>Misc tab panel and tab line improvements.</li>
+  <li>Fixes the stray “pp” that shows up when opening Vim in terminal. <a href="https://github.com/vim/vim/commit/44f707da6a06b8310bfe23f5477c7653215e1230">v9.2.0389</a></li>
+  <li>Misc performance improvements and security fixes.</li>
+  <li>Other platforms (these don’t affect MacVim and included for reference only):
+    <ul>
+      <li>Support for GTK 4 on Linux. <a href="https://github.com/vim/vim/commit/da5ebe71cbf56a89796000fa1aa92f6a76acf4c7">v9.2.0501</a></li>
+    </ul>
+  </li>
+</ul>
+
+<h1 id="r184-compatibility">Compatibility</h1>
+
+<p>Requires macOS 10.9 or above. (10.9 - 10.12 requires downloading a separate legacy build)</p>
+
+<p>Script interfaces have compatibility with these versions:</p>
+
+<ul>
+  <li>Lua 5.5</li>
+  <li>Perl 5.34</li>
+  <li>Python2 2.7</li>
+  <li>Python3 3.9 or above</li>
+  <li>Ruby 4.0</li>
+</ul>

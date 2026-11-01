@@ -1,20 +1,20 @@
     <item>
-      <title>MacVim release-183</title>
+      <title>MacVim release-184</title>
       <description><![CDATA[
 {% include_relative _appcast_style.css %}
 <div>
-{% include releases/r183.html %}
+{% include releases/r184.html %}
 </div>
 <p><br /><small><a href="https://github.com/macvim-dev/macvim/releases/latest">Latest release notes &gt;</a></small></p>
       ]]></description>
       <sparkle:fullReleaseNotesLink>https://github.com/macvim-dev/macvim/releases</sparkle:fullReleaseNotesLink>
-      <pubDate>Wed, 08 Apr 2026 06:00:00 +0000</pubDate>
+      <pubDate>Sun, 01 Nov 2026 10:00:00 +0000</pubDate>
       <sparkle:minimumSystemVersion>10.9</sparkle:minimumSystemVersion>
       <sparkle:maximumSystemVersion>10.12.99</sparkle:maximumSystemVersion>
-      <sparkle:version>183</sparkle:version>
-      <sparkle:shortVersionString>9.2.321</sparkle:shortVersionString>
+      <sparkle:version>184</sparkle:version>
+      <sparkle:shortVersionString>9.2.1252</sparkle:shortVersionString>
       <enclosure type="application/octet-stream"
-        url="https://github.com/macvim-dev/macvim/releases/download/release-183/MacVim_10.9.dmg"
-        sparkle:edSignature="MCaVKgBF943BBLJxi7eQOL+XDVnus0ykbW2HFkT26Ikrof7paqfdYBL6c8DrKRH+xtYNM51QYEw7aRIP3oeeDg==" length="26764318"
+        url="https://github.com/macvim-dev/macvim/releases/download/release-184/MacVim_10.9.dmg"
+        sparkle:edSignature="VyViB7lSqIDaEEr8lgfKDMEaS+bv99BV02CqZJbuLwczncj0nsOXn+IgWgNNw6QcjAkNwa3ThlOLHXggdnipAg==" length="27371978"
         />
     </item>
