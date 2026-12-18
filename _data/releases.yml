@@ -4,6 +4,8 @@
 # The prereleases list should only be filled if there's an active prerelease.
 # Otherwise it should be empty.
 prereleases:
+  - num: 184.1
+    date: "2026-12-18T05:33:58Z"
 
 releases:
   - num: 184

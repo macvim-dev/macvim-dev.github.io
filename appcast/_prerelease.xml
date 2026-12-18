@@ -1,0 +1,29 @@
+    <item>
+      <sparkle:channel>prerelease</sparkle:channel>
+      <title>MacVim prerelease-184.1</title>
+      <description><![CDATA[
+{% include_relative _appcast_style.css %}
+<div>
+{% include releases/r184.1.html %}
+</div>
+
+<p><br /><small><a href="https://github.com/macvim-dev/macvim/releases/">Latest release notes &gt;</a></small></p>
+      ]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/macvim-dev/macvim/releases</sparkle:fullReleaseNotesLink>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+      <sparkle:version>184.1</sparkle:version>
+      <sparkle:shortVersionString>9.2.1536</sparkle:shortVersionString>
+      <enclosure type="application/octet-stream"
+        url="https://github.com/macvim-dev/macvim/releases/download/prerelease-184.1/MacVim.dmg"
+        sparkle:edSignature="1BU0aceyzNDUO6jRCdePTPGJKhkOsXCsjbV4xlnttyaHU2hRK+JZGqP/aAaLAZPZvg/m+iI7jgeOUYZXYHp6BA==" length="26492653"
+        />
+      <sparkle:deltas>
+        <enclosure type="application/octet-stream"
+          url="https://github.com/macvim-dev/macvim/releases/download/prerelease-184.1/184_to_184.1.delta"
+          sparkle:deltaFrom="184"
+          sparkle:edSignature="FWtp0skFSzyS6X8IkhDAwna7jTUO1XDxTVjNj8sIPBcc7bp2/0QAlnWvV3SyGi//AsZ+9K+LuHdxbyKrCs/LAQ==" length="1234506"
+          />
+      </sparkle:deltas>
+
+    </item>
